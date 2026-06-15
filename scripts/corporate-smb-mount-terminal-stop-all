@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+/home/user_name/.local/bin/corporate-smb-mount stop-all
+echo
+read -r -p "Press Enter to close..."
