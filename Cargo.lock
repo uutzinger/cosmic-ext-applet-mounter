@@ -919,7 +919,7 @@ dependencies = [
 
 [[package]]
 name = "cosmic-ext-applet-mounter"
-version = "0.5.5"
+version = "0.5.6"
 dependencies = [
  "enumflags2",
  "i18n-embed",

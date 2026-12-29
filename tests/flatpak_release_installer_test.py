@@ -73,7 +73,7 @@ elif name == 'flatpak':
                 self.assertEqual(len(flatpak), 3)
                 downloads = [c for c in calls if c[0] == 'curl']
                 self.assertEqual(len(downloads), 2)
-                self.assertTrue(all('/v0.5.5/' in c[-1] for c in downloads))
+                self.assertTrue(all('/v0.5.6/' in c[-1] for c in downloads))
                 self.assertTrue(all('--user' in c for c in flatpak))
                 self.assertIn('--arch=' + expected, flatpak[1])
                 self.assertIn('org.freedesktop.Platform//25.08', flatpak[1])

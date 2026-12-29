@@ -767,11 +767,18 @@ Use saved profiles to identify connections during live follow-up.
 - [ ] Publish the reviewed source and screenshot changes and verify the remote branch.
 - [ ] Test a history cleanup in an isolated repository.
 
+## 0.5.6 privacy patch and v0.5.0 attachment removal — December 29, 2026
+
+- [x] Remove the identifying v0.5.0 source attachment and verify the updated checksum.
+- [x] Prepare the privacy patch source and verify its release metadata.
+- [ ] Build and inspect the Debian and Flatpak release artifacts.
+- [ ] Publish and verify v0.5.6.
+
 # Cloud Mounter Applet Future Task List
 
 Items that will be activated at some time in the future.
 
-## 0.5.6 — Google Drive native-document configuration
+## Google Drive native-document configuration
 
 Planned October 24, 2026; implementation and mode scope are not yet agreed.
 

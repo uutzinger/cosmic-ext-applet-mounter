@@ -4085,3 +4085,17 @@ same local PNGs.
 Source HEAD: 5b029befee3aeabeb9e22e57a37f34fb534ece80. The screenshots and
 metadata are local changes. Published copies and Git history were outside this
 edit.
+
+### December 29, 2026 — v0.5.0 identifying source asset removal
+
+The operator requested removal of the separately uploaded source tarball and a
+new privacy patch release. As a scoped exception, the GitHub CLI handled the
+old attachment because the maintained release scripts cover promotion and lack
+a historical attachment-removal operation. Verified the original SHA-256 and
+asset IDs 609089268 (tarball) and 609089292 (checksum list), removed only the
+tarball, and uploaded a replacement SHA256SUMS with its line removed.
+`gh release delete-asset` and `gh release upload --clobber` exited 0. A fresh
+checksum download and asset inventory confirmed that the four other attachments
+remain unchanged. The original bytes and verification receipts are retained in
+a restricted, ignored release work directory. The COSMIC submission is
+outside this change.

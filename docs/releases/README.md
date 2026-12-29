@@ -11,6 +11,7 @@ from engineering inventories and detailed test chronology.
 | 0.5.3 | [Native D-Bus integration and recovery — publication pending](v0.5.3.md) |
 | 0.5.4 | [OneDrive rclone mirrors and legacy deprecation — released October 20, 2026](v0.5.4.md) |
 | 0.5.5 | [Legacy retirement and setup/interface repairs — prepared, package acceptance pending](v0.5.5.md) |
+| 0.5.6 | [Privacy and release source refresh](v0.5.6.md) |
 
 Create new notes as `v<version>.md` during release preparation, label drafts
 clearly, and finalize them against the accepted artifact before publication.

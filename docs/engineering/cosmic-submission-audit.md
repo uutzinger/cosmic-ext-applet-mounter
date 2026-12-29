@@ -238,8 +238,8 @@ Raw source snapshots and URL/SHA256 index are local evidence at
 
 | Evidence | Reuse and limit |
 |---|---|
-| [Flatpak inspection receipt](../../target/task-runs/release-promotion-4fdzna92/summary.json) and [hosted run 39842934431](https://github.com/uutzinger/cosmic-ext-applet-mounter/actions/runs/39842934431) | Existing successful inspection of both architectures, packaging cd1b465, app pin 13e204e. Receipt success was reread; no new build or full artifact inspection. |
-| [Release preparation receipt](../../target/task-runs/release-prepare-v055/summary.json) | Existing successful six-target Debian reuse at cd1b465; no native/Flatpak installed acceptance implied. |
+| Local Flatpak inspection receipt `target/task-runs/release-promotion-4fdzna92/summary.json` and [hosted run 39842934431](https://github.com/uutzinger/cosmic-ext-applet-mounter/actions/runs/39842934431) | Existing successful inspection of both architectures, packaging cd1b465, app pin 13e204e. Receipt success was reread; no new build or full artifact inspection. |
+| Local release preparation receipt `target/task-runs/release-prepare-v055/summary.json` | Existing successful six-target Debian reuse at cd1b465; no native/Flatpak installed acceptance implied. |
 | [Published provenance](https://github.com/uutzinger/cosmic-ext-applet-mounter/releases/download/v0.5.5/FLATPAK-PROVENANCE.json) and [checksums](https://github.com/uutzinger/cosmic-ext-applet-mounter/releases/download/v0.5.5/SHA256SUMS) | Previously verified public artifacts; local provenance reread for source, pins and manifest/dependency hashes. No repeat download or hash of every package. Publication observations remain in the [completion record](../../Task%20List%20Completion%20Notes.md#v055-published-and-public-bytes-verified--october-22-2026). |
 | [Exact installed identity](../../Task%20List%20Completion%20Notes.md#final-flatpak-installed-identity-confirmed--october-22-2026) | Reuse x86_64 b8f91a7 recorded UI/Online/manual business OneDrive sync, deletion propagation and recovery-copy presence only. No new installed test. |
 

@@ -6,11 +6,9 @@ Cloud Mounter is an applet for the COSMIC™ desktop for managing storage
 connections to **OneDrive**, **SharePoint**, **Google Drive**, **Box**, **SMB**, and **SFTP**. It supports
 direct **Online mount** and **Offline mirror** mode.
 
-**0.5.5** updates connection controls, repairs Google Drive and Box browser
-authentication, improves Google directory preload, and retires the legacy
-abraunegg/onedrive mirror engine. See the [0.5.5 release notes](docs/releases/v0.5.5.md)
-for upgrade guidance and validation limits. Version 0.5.5 was published on
-October 22, 2026, with Debian packages and Flatpak bundles.
+**0.5.6** replaces identifying connection details in examples and screenshots and
+builds the packages from the sanitized repository history. See the
+[0.5.6 release notes](docs/releases/v0.5.6.md) for scope and compatibility.
 
 The applet simplifies mounting cloud storage. Users can turn storage
 connections on or off to reduce file manager stalls when the network is slow or
@@ -73,11 +71,10 @@ To reduce data integrity risks, **do not**:
 The [documentation index](docs/index.md) links to setup guides, release notes,
 and engineering records.
 
-[Release 0.5.5](https://github.com/uutzinger/cosmic-ext-applet-mounter/releases/tag/v0.5.5)
-is the current published release and provides Debian packages and Flatpak bundles.
-The download installers below default to **0.5.5** and accept an explicit
-`--version X.Y.Z` override. A PR to the COSMIC Flatpak repository is planned;
-GitHub bundles do not imply COSMIC repository approval.
+[Release 0.5.6](https://github.com/uutzinger/cosmic-ext-applet-mounter/releases/tag/v0.5.6)
+provides Debian packages and Flatpak bundles. The installers below default to
+**0.5.6** and accept an explicit `--version X.Y.Z` override. The COSMIC Flatpak
+submission is reviewed separately.
 
 When replacing an existing installation, stop its connections, close its windows
 and remove it from the panel first. Run only one native or Flatpak edition at a
