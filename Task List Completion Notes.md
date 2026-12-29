@@ -4014,3 +4014,74 @@ Scoped task/evidence whitespace check passes (exit 0); repository-wide draft
 trailing whitespace was previously reported and is deliberately preserved.
 Commit authorized; push is not requested. Commit identity/outcome is recorded
 in Git history and the operator response, not predicted in this record.
+
+### December 29, 2026 — public connection example sanitization
+
+Kept the SMB parser regression and replaced identifying values in tests,
+fixtures, controlled examples and public documentation. The OpenConnect guide
+now shows the requested gateway placeholder. The SharePoint test URLs also use
+a sample tenant and site. GitHub owner references, package maintainer contact,
+and the installed app and D-Bus identifiers retain their published values.
+Historical records keep their task statuses and outcomes with example labels and
+paths substituted. The examples still accept the existing environment overrides
+for explicitly supplied live-test targets.
+
+Files changed for this task:
+- Rust: `src/{app,process,providers,sharepoint,sync}.rs`,
+  `tests/teams_mirror_guard_live.rs`, and the three existing examples
+  `controlled_rclone_offline_mirror_setup`,
+  `controlled_rclone_online_mount_setup`, and `recover_config_from_units`.
+- Docs: `docs/openconnect.md`, the development cleanup and script tooling
+  inventories, `scripts/archive/README.md`, the task list, carry-forward and
+  completion notes, and the three matching task/notes archives under
+  `docs/archive/` through v0.5.3 and v0.5.4.
+
+Source HEAD: 5b029befee3aeabeb9e22e57a37f34fb534ece80. The working tree
+included existing unrelated edits.
+- `just fmt`: exit 0.
+- `bash scripts/dev.sh check`: exit 0, dirty source;
+  `target/task-runs/dev-check-c_2lsap0/`.
+- `cargo test --locked smb_remote_details_parser_loads_non_secret_fields_only`:
+  exit 0, one matching regression passed.
+- Initial `bash scripts/dev.sh gate`: exit 101. Formatting and lint passed;
+  the sandbox denied a VPN unit test's local listener.
+  `target/task-runs/dev-gate-viwbmm_t/`.
+- Host-access `bash scripts/dev.sh gate`: exit 0, dirty source;
+  `target/task-runs/dev-gate-jv5sy1g0/`. Formatting, Clippy, ordinary Rust tests
+  and Python suites passed. Ignored live tests were outside the gate.
+- Current-source text scan for the former endpoints, aliases and private username
+  contexts and `git diff --check`: exit 0.
+
+Acceptance covers current text and automated checks. The tracked screenshots
+`Change_Connection.png`, `Popup.png`, and `Reorder_Connections.png` still show
+connection labels or paths. Commit, push, history rewrite, installation and live
+profile changes were outside this task. A companion screenshot update and any
+history cleanup require separate scope. The oldest affected source is still
+reachable from all three public branches and all 17 tags examined in the audit.
+
+### December 29, 2026 — screenshot privacy edits
+
+Blurred identifying labels in `resources/Add_Connection.png`,
+`resources/Change_Connection.png`, both `resources/PopUp.png` and
+`resources/Popup.png`, and `resources/Reorder_Connections.png`. The
+redactions cover saved connection and VPN names, the personalized mountpoint
+path, and visible generated identifiers. `Settings.png` had no such fields.
+Updated the three affected screenshot URLs in `resources/app.metainfo.xml`
+to reference the current source branch. The README continues to reference the
+same local PNGs.
+
+- Built-in image editing generated the obscuring regions. Compositing kept the
+  source dimensions and pixel comparisons reported zero changed pixels outside
+  the selected rectangles for each edited PNG.
+- Visual review, OCR scans of all six tracked screenshots, PNG dimension and
+  text-chunk checks, and the local AppStream screenshot reference check passed.
+- `bash scripts/dev.sh metadata-check`: exit 0, dirty source;
+  `target/task-runs/dev-metadata-check-w8jw9pud/`. The recipe reported its
+  known COSMIC category and AppStream binary-provider diagnostics.
+- Host-access `bash scripts/dev.sh gate`: exit 0, dirty source;
+  `target/task-runs/dev-gate-7od1zyq4/`. Formatting, lint and automated
+  tests passed. `git diff --check`: exit 0.
+
+Source HEAD: 5b029befee3aeabeb9e22e57a37f34fb534ece80. The screenshots and
+metadata are local changes. Published copies and Git history were outside this
+edit.

@@ -79,14 +79,14 @@ In the editor:
 5. Save the profile. Do not put a password or second-factor response in the
    profile or in a command.
 
-For example, a corporate profile may use:
+A corporate VPN profile may use the following values. Replace the example
+gateway with the address supplied by your VPN administrator.
 
 - Name: `Corporate OpenConnect`
 - Protocol: **Cisco AnyConnect or OpenConnect**
 - Gateway: `https://vpn_address/folder`
 
 Select the saved profile as the connection's VPN dependency in this applet.
-When the applet activates it, the OpenConnect dialog should request the fields
-defined by the gateway—for example, username, password, and `MFA method`—and
-then start the second-factor authentication. The exact fields and gateway URL
-are organization-specific.
+When the applet activates the profile, respond to the OpenConnect prompts.
+Depending on the gateway, it may ask for your username, password, and MFA
+method before starting second-factor authentication.

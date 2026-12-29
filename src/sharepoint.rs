@@ -912,8 +912,7 @@ mod tests {
             "https://example.sharepoint.com/sites/Corporate-Assessment/Shared%20Documents"
         );
         assert!(
-            parse_library_url("https://example.sharepoint.com/sites/Corporate-Assessment")
-                .is_err()
+            parse_library_url("https://example.sharepoint.com/sites/Corporate-Assessment").is_err()
         );
         assert!(
             parse_library_url(

@@ -753,6 +753,20 @@ all-provider sandbox acceptance.
 - [x] Validate the operator's guide edits, PR draft and screenshots for commit/push;
   preserve draft wording and verify upstream before pushing.
 
+## Public connection example sanitization — December 29, 2026
+
+Connection labels, usernames and endpoints in public records may be placeholders.
+Use saved profiles to identify connections during live follow-up.
+
+- [x] Replace identifying connection data in text fixtures, examples and documentation.
+- [x] Verify sanitized fixtures and the development gate.
+- [x] Obscure saved connection names and identifying fields in tracked screenshots.
+
+## Privacy cleanup publication — December 29, 2026
+
+- [ ] Publish the reviewed source and screenshot changes and verify the remote branch.
+- [ ] Test a history cleanup in an isolated repository.
+
 # Cloud Mounter Applet Future Task List
 
 Items that will be activated at some time in the future.

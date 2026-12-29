@@ -1648,7 +1648,7 @@ validation after the SFTP native release.
   Error so the confirmed Repair flow is offered; and skip `reset-failed` when
   the service is already inactive with a successful result.
 
-- [x] Test Box recursive `vfs/refresh` without fast-list. Reject it after the UA
+- [x] Test Box recursive `vfs/refresh` without fast-list. Reject it after the corporate
   Box prototype reached HTTP 429 `rate_limit_exceeded` and retained little useful
   metadata.
 - [x] Test an SMB recursive VFS refresh through Cisco VPN. Reject it because the

@@ -14,6 +14,9 @@ state, mount table and local folder metadata. Safety: preserve credentials,
 pending uploads, mirror/recovery data and retained connections. This review
 does not authorize deleting remote files or pruning engine state.
 
+December 29, 2026: Identifying labels and paths below use placeholders. Verify
+actual names against the saved profiles and user units before any live cleanup.
+
 ## Services
 
 - All 11 UUID-named managed connection services have matching saved profiles.

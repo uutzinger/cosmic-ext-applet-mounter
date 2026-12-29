@@ -93,7 +93,7 @@ recursive VFS refresh and approve bounded directory walks for implementation.**
   Error so the confirmed Repair flow is offered; and skip `reset-failed` when
   the service is already inactive with a successful result.
 
-- [x] Test Box recursive `vfs/refresh` without fast-list. Reject it after the UA
+- [x] Test Box recursive `vfs/refresh` without fast-list. Reject it after the corporate
   Box prototype reached HTTP 429 `rate_limit_exceeded` and retained little useful
   metadata.
 - [x] Test an SMB recursive VFS refresh through Cisco VPN. Reject it because the
@@ -2917,7 +2917,7 @@ D-Bus activations remained in preparation and opened no authentication dialog;
 each later failed and its active-connection object was removed. Restarting only
 `nm-applet` after COSMIC was fully running changed its registration order. The
 next D-Bus activation immediately presented authentication and reached active
-connection state `2` and VPN state `5`, restoring `10.138.0.0/17` and the two UA
+connection state `2` and VPN state `5`, restoring `10.138.0.0/17` and the two corporate
 DNS servers. This demonstrates a post-login secret-agent ordering defect: mere
 process or well-known-bus-name detection is insufficient. Task (6) step 5 stays
 open until the session setup is corrected and succeeds without a manual agent

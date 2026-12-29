@@ -10,7 +10,7 @@ user guides reference that old directory. All nine active scripts remain in
 | `cisco-vpn-start`, `cisco-vpn-stop`, `cisco-vpn-status` | Proprietary Cisco command/session control | Applet NetworkManager D-Bus VPN integration and documented OpenConnect setup. |
 | `cloud-box-onedrive-toggle`, `cloud-box-onedrive-toggle-terminal` | Box/OneDrive shell toggles and terminal launch | Applet managed online connections and typed service control. |
 | `cloud-google-toggle`, `cloud-google-toggle-terminal` | Google Drive shell toggles and terminal launch | Applet managed online connections and typed service control. |
-| `corporate-smb-mount`, `corporate-smb-mount-terminal-stop-all` | Organization-specific share/VPN mount control | Saved applet SMB/VPN connection and managed service control. |
+| `corporate-smb-mount`, `corporate-smb-mount-terminal-stop-all` (placeholder names) | Organization-specific share/VPN mount control | Saved applet SMB/VPN connection and managed service control. |
 
 These scripts are frozen historical material, not tested current commands. Their
 paths, assumptions and external tool requirements may be obsolete. Do not install,

@@ -1169,7 +1169,10 @@ mod tests {
         )
         .expect("plan");
 
-        assert_eq!(plan.path1_remote, "corporate_smb:Research/user_name/Projects");
+        assert_eq!(
+            plan.path1_remote,
+            "corporate_smb:Research/user_name/Projects"
+        );
         assert_eq!(
             plan.remote_recovery_path,
             format!(

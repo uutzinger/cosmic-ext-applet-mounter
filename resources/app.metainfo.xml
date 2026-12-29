@@ -62,7 +62,7 @@
   </branding>
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/uutzinger/cosmic-ext-applet-mounter/v0.5.2/resources/Popup.png</image>
+      <image>https://raw.githubusercontent.com/uutzinger/cosmic-ext-applet-mounter/master/resources/Popup.png</image>
       <caption>Manage storage connections from the COSMIC panel popup.</caption>
     </screenshot>
     <screenshot>
@@ -70,11 +70,11 @@
       <caption>Configure connection actions, sleep cleanup, and directory preloading.</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/uutzinger/cosmic-ext-applet-mounter/v0.5.2/resources/Add_Connection.png</image>
+      <image>https://raw.githubusercontent.com/uutzinger/cosmic-ext-applet-mounter/master/resources/Add_Connection.png</image>
       <caption>Add a storage connection with provider, mode, remote, local target, and VPN options.</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/uutzinger/cosmic-ext-applet-mounter/v0.5.2/resources/Change_Connection.png</image>
+      <image>https://raw.githubusercontent.com/uutzinger/cosmic-ext-applet-mounter/master/resources/Change_Connection.png</image>
       <caption>Modify, test, disable, remove, preview, or synchronize an existing connection.</caption>
     </screenshot>
   </screenshots>

@@ -15326,7 +15326,7 @@ mod tests {
             remote_reference: "test_smb".into(),
             smb_host: "files.example.edu".into(),
             smb_user: "user_name".into(),
-            smb_domain: "UA".into(),
+            smb_domain: "CORPORATE".into(),
             smb_password: "secret passphrase".into(),
             ..ConnectionDraft::default()
         };
@@ -15341,7 +15341,7 @@ mod tests {
         assert!(command.contains(" --non-interactive"));
         assert!(!command.contains("files.example.edu"));
         assert!(!command.contains("user_name"));
-        assert!(!command.contains("UA"));
+        assert!(!command.contains("CORPORATE"));
         assert_eq!(setup.password.as_deref(), Some("secret passphrase"));
         let password_request =
             smb_rclone_config_password_request(&setup).expect("password request");
@@ -15935,7 +15935,7 @@ mod tests {
             name: "existing".into(),
             host: Some("files.example.edu".into()),
             user: Some("user_name".into()),
-            domain: Some("UA".into()),
+            domain: Some("CORPORATE".into()),
             password: None,
         };
 
@@ -16010,7 +16010,7 @@ mod tests {
             name: "new_smb".into(),
             host: Some("files.example.edu".into()),
             user: Some("user_name".into()),
-            domain: Some("UA".into()),
+            domain: Some("CORPORATE".into()),
             password: Some("secret passphrase".into()),
         };
 
@@ -16028,7 +16028,7 @@ mod tests {
         assert!(command.contains(" --non-interactive"));
         assert!(!command.contains("files.example.edu"));
         assert!(!command.contains("user_name"));
-        assert!(!command.contains("UA"));
+        assert!(!command.contains("CORPORATE"));
         assert_eq!(
             requests[2].sanitized_command(),
             "rclone config password new_smb pass [REDACTED]"
