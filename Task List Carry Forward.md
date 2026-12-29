@@ -386,3 +386,220 @@ _Subsection: Task (5): Bisync coordinator migration_
   release. Source/offline tests and live metadata validation are not hosted
   publication acceptance; do not rebuild 0.5.3 merely to test this workflow.
 
+
+## Open items carried forward from v0.5.6
+
+### From: 0.5.5: legacy abraunegg engine removal
+
+- [ ] Repeat package-specific upgrade acceptance before claiming Debian or Flatpak
+  removal-release support. No Debian or Flatpak package was built or installed in
+  this phase.
+  Include the retained retired-profile missing-service regression in this same
+  disposable upgrade check: absent retired unit must not cause recurring refresh
+  warnings, while the unsupported row remains visible and its data preserved.
+
+### From: 0.5.5 GUI Clean Up
+
+  - [ ] October 22 Box Offline initial Preview failure: operator reopened the
+    saved connection, Preview failed (recalled exit status 7), and retry was
+    unavailable. Diagnosis and source repair are complete: the recovery directory
+    lacked an exclusion. Only installed whole-root retry remains open; the
+    completed subfolder Preview/Sync and recovery-copy checks are recorded below.
+    - [x] Expose bounded, redacted engine diagnostics on failed mirror commands:
+      focused tests, check, localization and gate pass. October 22 installed
+      screenshot confirms diagnostic rendering and backup-directory overlap.
+    - [x] Correct the Offline main-applet toggle after a failed Preview: paused
+      indication now derives independently from cached unit observations while
+      retaining failure/Repair state. Check, four focused tests and gate pass;
+      October 22 native Google failure/recovery check passes: toggle stayed off,
+      Repair available, then Preview/Sync passed after repair and folder restore.
+      Flatpak rendering acceptance remains pending.
+    - [x] Fix Box/Google root-mirror recovery exclusion: installed diagnostic
+      identifies backup-directory overlap. Established subfolder filters preserved;
+      focused/check/gate and disposable real-engine root Preview/recovery pass.
+      Installed whole-root Box acceptance remains pending.
+
+- [ ] SharePoint whole-library installed acceptance remains separate: use a
+  suitable small library or record an explicit limit. Archive-subfolder success
+  does not establish whole-library acceptance.
+
+- [ ] October 22 0.5.5 release preparation started: finalize source review and
+  release metadata, freeze approved application/packaging commits and update the
+  old Flatpak pin before the single release build. Use the combined package
+  checklist in `docs/engineering/cosmic-submission-audit.md`; install/upgrade
+  acceptance, tag and publication remain separate. COSMIC repository PR later.
+  - [x] October 22 README refresh: align current controls, engine retirement,
+    setup/authentication, remote management and scheduling with 0.5.5. Preserve
+    operator screenshot/layout edits; distinguish published downloads from candidates.
+  - [x] Read-only Flatpak preflight: all four required x86_64 refs available;
+    dirty packaging checkout blocks build. Old 0.5.4 app pin identified separately.
+    Cargo vendor parity tests pass; 23 declared grants and retained host-engine
+    rationale reviewed. No build, install or dispatch performed.
+  - [x] Approved source freeze: b43f316 records 0.5.5 implementation/tests/docs;
+    Flatpak app pin updated to its full SHA in a separate packaging commit.
+    Push Buttons remains untracked. Final release metadata/package acceptance
+    are pending; no push, tag, build or publication implied.
+  - [x] October 22 release metadata finalized for package preparation: stable
+    AppStream 0.5.5, Debian unstable entry/date and versioned release notes/index.
+    Native/package evidence and whole-root limits remain explicit. Operator
+    removed Push Buttons after its inventory moved to engineering documentation.
+    Finalized app inputs committed as 13e204e; Flatpak pin refreshed to its full
+    SHA before building. Package acceptance, builds and publication remain separate.
+  - [x] October 22 pushed cd1b465 after upstream fetch/reconciliation (0 behind,
+    4 ahead), verified remote identity and dispatched Debian run 39842941118
+    (six targets) and Flatpak run 39842934431 (both architectures). Both runs
+    were in progress at confirmation; artifacts/acceptance are not yet passed.
+  - [x] October 22 Flatpak run 39842934431: both architectures built
+    successfully. Maintained candidate inspector downloaded and verified source/
+    provenance/checksums/metadata for both bundles; receipt release-promotion-4fdzna92.
+    Installed package acceptance remains pending. Debian last observed 3/6 passed
+    (all arm64), amd64 still running; existing tracker continues, no redispatch.
+  - [x] October 22 Ubuntu 26.04 amd64 retry: operator approved canceling
+    the slow dependency-download job after about 38 minutes. Same run 39842941118
+    attempt 2 retries only that target at cd1b465 (job 120068845122). Five other
+    targets retained success. Retry and six-package download/verification passed;
+    receipt target/artifacts/ci-39842941118/receipt.json. Installed acceptance pending.
+  - [x] October 22 test-computer Debian smoke: operator confirms installed
+    package version 0.5.5 and panel applet loads/looks as expected after guided
+    Ubuntu 24.04 amd64 package installation. Native UI smoke only; independent
+    running-process identity, Settings, connection lifecycle and retained-profile
+    upgrade checks remain separate. Duplicate Flatpak removal not confirmed.
+  - [x] October 22 test-computer Debian Settings/editor smoke: following
+    gear/editor guidance, operator reports all looks as expected. Accept reported
+    Settings/editor appearance and absence of communication warning; backend
+    connection lifecycle and retained-profile upgrade acceptance remain separate.
+  - [x] October 22 test-computer Debian Online smoke: operator reports
+    Test and Mount succeeded, then Unmount returned the toggle to off. Provider
+    and file-list/content observations were not separately specified; accept this
+    reported package lifecycle only. Mirror/legacy upgrade/Flatpak remain separate.
+  - [x] October 22 test-computer Debian Offline smoke: operator reports
+    the guided small-subfolder Preview/Sync Now/download test passed. Accept
+    reported manual mirror package smoke; scheduled worker, retained-profile
+    upgrade and Flatpak acceptance remain separate.
+  - [x] October 22 test-computer Flatpak runtime/UI smoke: screenshot of
+    flatpak ps identifies Cloud Mounter running in the sandbox; operator confirms
+    popup/Settings/editor look okay after guided checks. Exact installed OSTree
+    commit and connection/portal/worker/upgrade checks remain separate.
+  - [x] October 22 test-computer Flatpak Online smoke: operator reports
+    the guided Test/Mount/folder listing/Unmount check passed, with toggle off.
+    This accepts the scoped installed sandbox Online lifecycle; mirror, exact
+    installed commit and retained-profile/upgrade checks remain separate.
+  - [x] October 22 test-computer Flatpak business OneDrive Offline: operator
+    reports Sync Now completed, then a cloud-deleted file also disappeared
+    locally. Accept reported sync completion and cloud-to-local deletion;
+    recovery-copy presence, initial download and scheduling remain separate.
+  - [x] October 22 test-computer Flatpak business OneDrive recovery: operator
+    confirms the cloud-deleted file is preserved in the configured local recovery
+    folder. Presence accepted; restore/content integrity and scheduled execution
+    were not separately tested.
+  - [x] October 22 test-computer Flatpak exact identity: operator confirms
+    installed OSTree commit b8f91a7bb2c6a0b321ee887718f488131bbe42798cd3944e1f5d07473b929098,
+    matching the inspected x86_64 candidate from run 39842934431. Scoped sandbox
+    UI/Online/manual business-mirror deletion/recovery results apply to this artifact.
+  - [o] October 22 operator skips the 15-minute final Flatpak scheduled-worker
+    check. Record exact-candidate scheduled execution as untested; reuse earlier
+    timer evidence only at its original scope. Manual Flatpak sync/recovery passed.
+  - [x] October 22 tag preparation: approved isolated release/0.5.5 branch
+    and v0.5.5 tag point to built packaging cd1b465. Maintained release script
+    reused verified Debian run 39842941118; no rebuild/publication. Receipt:
+    target/task-runs/release-prepare-v055/summary.json. README/evidence remain
+    later master commits; package upgrade limitations remain explicit.
+
+### From: 0.5.5 installed/package acceptance before COSMIC submission — October 23, 2026
+
+- [ ] Test active-transfer sleep faults, or retain explicit coverage limits.
+  October 24: idle VM suspend/wake feasibility failed before transfer testing
+  (graphics blockage, then no observed timed/key wake); VM recovered. Active-
+  transfer sleep remains blocked, with no applet cause established. Preserve
+  detailed failure/recovery chronology in completion notes.
+  New feasible experiment: host 8.4.5 emits ICH9-LPC.disable_s3=1 for q35+pve1.
+  Back up configuration and cleanly shut down before enabling S3 explicitly;
+  cold-boot and check for guest deep sleep before another idle test.
+  Operator reports stopped, follows S3-enable/start guidance; guest now shows
+  s2idle [deep]. Idle S3 suspend/wake verification is next; no pass yet.
+  Subsequent guest-agent suspend request could not be delivered; QEMU reports
+  running and SPICE output inactive. Recover and inspect previous-boot sleep
+  logs before another suspend or display/firmware change; S3 entry unconfirmed.
+  Previous-boot systemd log now shows suspend returned and service finished
+  successfully (14:13:31–14:14:23). Kernel sleep mode and graphics/session
+  recovery still need diagnosis; no active-transfer sleep acceptance yet.
+  Kernel now confirms suspend entry (deep), waking from S3, low-level resume
+  complete and suspend exit. Desktop/SPICE recovery remains unsuccessful; inspect
+  unfiltered resume warning/trace before another configuration change.
+  Unfiltered log shows an unchecked MSR write during CPU-state restoration,
+  followed by CPUs/devices returning and suspend exit. The warning does not
+  establish the cause of the inactive display; host CPU/QEMU compatibility
+  remains to be checked before another idle experiment.
+  Host confirmed Ryzen 9 5900XT and pve-qemu-kvm 9.2.0-7. Temporary
+  x86-64-v2-AES CPU experiment caused desktop application launching to fail;
+  logout/reboot controls remained available. Operator reports restoring
+  cpu: host. Subsequent diagnostics found guest networking disabled and no
+  routes; enabling networking restored reported operation. Cause of the
+  disabled networking and its relationship to application launching remain
+  unconfirmed. Active-transfer sleep acceptance remains outstanding.
+
+### From: 0.5.5 Flatpak Pull Request, AI consideration
+
+- [ ] Prepare the actual COSMIC repository submission after the planned 0.5.5
+  changes; operator authors and acknowledges the contribution. Obtain maintainer
+  decisions on host execution/dependencies and runtime/portal compatibility.
+
+### From: 0.5.5 validation and expansion backlog
+
+- [ ] Extend installed Flatpak coverage beyond the accepted 0.5.5 UI/Online and
+  manual business OneDrive mirror/deletion/recovery smoke: provider-specific
+  setup/browser consent, portal-grant persistence, generated host service/timer
+  behavior, and clean-profile mount/mirror/VPN/uninstall combinations. The final
+  October 22 scheduled-worker check was skipped; October 24 personal OneDrive
+  scheduled download/upload passed on the final x86_64 Flatpak (see pre-submission
+  acceptance above). Reuse tests at their recorded scope; local prototypes are
+  separate evidence.
+
+- [ ] After COSMIC repository acceptance, check Store discovery, installation,
+  updates and removal from that channel. GitHub bundle availability and its
+  installed smoke checks do not establish COSMIC Store acceptance.
+
+- [ ] If later needed, broaden installed SFTP error-notice checks to host-key,
+  unreadable-file, permission, agent, and timeout variants, and live-check a
+  VPN-bound SFTP connection. Direct protocol and automated classifier tests
+  already cover these errors; they are not repeat gates for the native release.
+
+- [ ] Broaden Google Drive `--fast-list` testing to a larger ordinary drive and
+  shared drive, including API/rate-limit behavior; repeat cloud cold-cache
+  preload trials without reading or changing file contents. Root-first browsing
+  improvement already passed natively; selectable shallow-depth scopes remain
+  deliberately out of scope.
+
+- [ ] Live-check Box and SMB preload on suitable cloud/LAN shares, and shared
+  cancellation on OneDrive (onedriver), Box, SMB, and Google Drive's RC refresh
+  when suitable active-preload shares are available.
+
+- [ ] Extend native/Flatpak Settings/editor visual coverage to alternate scaling,
+  long lists, long or localized titles/labels, all-window keyboard/focus behavior,
+  editor-save edge cases and background status updates. Native Return/Tab/focus,
+  light/dark appearance at usual scaling, shared Save confirmations and scoped
+  packaged Settings/editor smoke already passed. OneDrive rclone Offline setup
+  exists; new/existing-remote verification has native acceptance.
+
+- [ ] Exercise the full Cisco/NetworkManager password/MFA, concurrent-request,
+  and rejected-credential path with a real VPN profile; add the separately
+  planned waiting/Cancel/Retry UI before accepting that extended workflow.
+  Include a VPN-bound SFTP connection when that combination is available.
+
+- [ ] Broaden the shipped rclone OneDrive Offline mirror's testing: very large
+  trees, shared-with-me and SharePoint-backed libraries, personal vault, Graph
+  throttling (HTTP 429) and retry behavior, Office-document metadata changes,
+  and tenant conditional-access/consent policies. These scenarios do not imply
+  additional supported target types; review support boundaries before testing.
+
+- [ ] Evaluate whether a debounced local-change trigger (starting one scheduled
+  bisync after local edits) is worth a separate watcher, since scheduled polling
+  replaces abraunegg's immediate local upload. Measure CPU/power first; do not add
+  a second writer to a mirror.
+
+- [ ] Exercise repeated logind/inhibitor and native/Flatpak lid/menu suspend
+  fault cases, then investigate the separately reported onedriver (OneDrive
+  Online) sleep hang with journal evidence. Reuse normal/idle sleep observations
+  only at their recorded scope; see the [historical acceptance map](docs/engineering/release-054-acceptance-audit.md)
+  and [archived execution notes](docs/archive/task-list-completion-notes-through-v0.5.4.md).
+  Those observations do not establish active-transfer or repeated fault handling.
