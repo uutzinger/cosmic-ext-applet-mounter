@@ -9,12 +9,12 @@ final COSMIC repository submission.
 submission. It requires a selected JSON manifest in a separate clean checkout
 at an expected commit, tracked referenced inputs, full Git source commit pins
 and SHA-256 for remote archives/files. Tags alone and directory-source prototypes
-are rejected. The source manifest now pins reviewed 0.5.5 implementation commit
-`13e204ec93049587611978c0cfbad0f9e0a5968c` for package preparation.
+are rejected. The source manifest pins the sanitized 0.5.6 application source
+at `fa691017debb1741782722e745a1e82c0ffe3451`.
 The wrapper does not change that pin or choose a runtime. The packaging changes
 must also be committed before a clean-checkout candidate build.
 
-**Published 0.5.5:** tag/packaging cd1b465 uses the app pin above. Both Flatpak
+**Published 0.5.5:** the original packaging and app pins were recorded in its acceptance evidence. Both Flatpak
 architectures built and were inspected; exact x86_64 installed UI/Online/manual
 mirror smoke passed. Remaining acceptance limits and immutable identities are in
 the [current submission baseline](../../docs/engineering/cosmic-submission-audit.md#current-submission-baseline--published-055).
